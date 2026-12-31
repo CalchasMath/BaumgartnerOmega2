@@ -1,0 +1,26 @@
+name = "BAOmega2"
+version = "0.1.0"
+defaultTargets = ["Baumgartner"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "b31dc62b2a489c8c1f7904e3002eea3556927c88"
+
+[[lean_lib]]
+name = "NoAronszajn"
+srcDir = "TreeLibrary"
+
+[[lean_lib]]
+name = "BAOmega2"
+
+[[lean_lib]]
+name = "Baumgartner"
+
+[leanOptions]
+autoImplicit = false
