@@ -9,16 +9,16 @@ A set of reals is $\aleph_2$-dense if it meets every nonempty open interval in e
 In particular,
 
 $$
-\operatorname{Con}(\mathsf{ZFC}+\text{there is a supercompact cardinal})
-\ \Longrightarrow\
-\operatorname{Con}(\mathsf{ZFC}+\mathrm{BA}_{\aleph_2}).
+\mathrm{Con}(\mathsf{ZFC}+\text{there is a supercompact cardinal})
+\Longrightarrow
+\mathrm{Con}(\mathsf{ZFC}+\mathrm{BA}_{\aleph_2}).
 $$
 
 ## The argument
 
 Consider two dense sets $X$ and $Y$. If we try to force an isomorphism by finite approximations, the one-point maps sending a fixed $x$ to different points of $Y$ already form an antichain. Which countably many images should we allow for each $x$?
 
-Sections 2 and 3 give an answer assuming $\operatorname{nm}_{\omega_1}(\aleph_2)>\aleph_2$ and $2^{\aleph_0}\leq\aleph_2$. The same selection lemma gives the principle (∗∗) of Moore and Todorčević. Sections 4 through 9 give a countably closed forcing which establishes the matching inequality together with CH. The last step is the isomorphism construction.
+Sections 2 and 3 give an answer assuming $\mathrm{nm}_{\omega_1}(\aleph_2)>\aleph_2$ and $2^{\aleph_0}\leq\aleph_2$. The same selection lemma gives the principle (∗∗) of Moore and Todorčević. Sections 4 through 9 give a countably closed forcing which establishes the matching inequality together with CH. The last step is the isomorphism construction.
 
 ## The formal proof
 
