@@ -1,0 +1,12 @@
+.DS_Store
+.lake/
+*.olean
+*.ilean
+*.trace
+Manuscript/*.aux
+Manuscript/*.out
+Manuscript/*.log
+Manuscript/*.xdv
+Manuscript/*.synctex.gz
+Manuscript/*.fls
+Manuscript/*.fdb_latexmk
