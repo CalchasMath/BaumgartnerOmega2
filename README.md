@@ -2,7 +2,7 @@
 
 [Manuscript](Manuscript/Baumgartner.pdf) · [LaTeX](Manuscript/Baumgartner.tex) · [Statement in Lean](Lean/Baumgartner/Statement.lean) · [Proof](Lean/Baumgartner/Main.lean)
 
-A set of reals is $\aleph_2$-dense if it meets every nonempty open interval in exactly $\aleph_2$ points. Baumgartner asked whether it is consistent that there is, up to order isomorphism, exactly one such set.
+A set of reals is $\aleph_2$-dense if it meets every nonempty open interval in exactly $\aleph_2$ points. Baumgartner asked whether it is consistent that there is, up to order isomorphism, exactly one such set. We write $\mathrm{BA}_{\aleph_2}$ for this assertion of existence and uniqueness.
 
 **Theorem.** Suppose $\kappa$ is uncountable and there is a $\kappa$-complete normal fine ultrafilter on $P_\kappa(2^\kappa)$. There is a forcing of size at most $2^\kappa$ which preserves $\omega_1$ and the regularity of $\kappa$, makes $\kappa=\aleph_2$, and forces Baumgartner’s axiom at $\aleph_2$.
 
@@ -16,9 +16,11 @@ $$
 
 ## The argument
 
-Consider two dense sets $X$ and $Y$. If we try to force an isomorphism by finite approximations, the one-point maps sending a fixed $x$ to different points of $Y$ already form an antichain. Which countably many images should we allow for each $x$?
+Let $X$ and $Y$ be $\aleph_2$-dense sets of reals. If we try to force an isomorphism by finite approximations, the one-point maps sending a fixed $x$ to different points of $Y$ already form an antichain. Which countably many images should we allow for each $x$?
 
-Sections 2 and 3 give an answer assuming $\mathrm{nm}_{\omega_1}(\aleph_2)>\aleph_2$ and $2^{\aleph_0}\leq\aleph_2$. The same selection lemma gives the principle (∗∗) of Moore and Todorčević. Sections 4 through 9 give a countably closed forcing which establishes the matching inequality together with CH. The last step is the isomorphism construction.
+For an uncountable cardinal $\kappa$, let $\mathrm{nm}_{\omega_1}(\kappa)$ be the least size of a family of functions from $\kappa$ to itself such that every function from $\kappa$ to itself agrees with some member of the family on an uncountable set.
+
+Sections 2 and 3 show how to choose the images assuming $\mathrm{nm}_{\omega_1}(\aleph_2)>\aleph_2$ and $2^{\aleph_0}\leq\aleph_2$. The same selection lemma gives the two principles of Moore and Todorčević concerning injections of $\omega_2$ into itself. In Sections 4 through 9 we obtain the matching inequality together with the continuum hypothesis by countably closed forcing. We then force the isomorphisms.
 
 ## The formal proof
 
