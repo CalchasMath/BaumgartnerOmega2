@@ -48,23 +48,19 @@
 \end{center}
 
 \begin{abstract}
-Assuming that $\kappa$ is $2^\kappa$-supercompact, we prove that
-it is consistent that $2^{\aleph_0}\geq\aleph_2$ and any two
-$\aleph_2$-dense sets of reals are order isomorphic. The main
-point is to show that by a countably closed forcing one can make
-$\kappa=\aleph_2$ and $\nm_{\omega_1}(\kappa)>\kappa$. We give
-an elementary proof that this last inequality at $\aleph_2$
-implies the principle $(**)$ of Moore and Todor\v{c}evi\'c.
+Baumgartner asked whether it is consistent that, up to order
+isomorphism, there is just one set of reals meeting every nonempty
+open interval in exactly $\aleph_2$ points. We prove that this is
+consistent relative to a supercompact cardinal. The main part of
+the proof is a countably closed forcing construction. In the
+resulting model, given any $\aleph_2$ functions from $\omega_2$
+to itself, one can find another such function which agrees with
+each of them at only countably many points. An elementary argument
+then gives both principles of Moore and Todor\v{c}evi\'c concerning
+injections of $\omega_2$ into itself.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
-
-In 1973 Baumgartner \cite{Bau73} proved that it is consistent that
-any two $\aleph_1$-dense sets of reals are order isomorphic. He
-asked \cite{Bau82} whether the same is true of $\aleph_2$-dense
-sets, provided of course that there are such sets. In this paper
-we give a proof of the consistency of this assertion from a large
-cardinal hypothesis.
 
 For an infinite cardinal $\kappa$, a set $X$ of reals is
 \emph{$\kappa$-dense} if $|X\cap(a,b)|=\kappa$ for all reals $a<b$.
@@ -73,6 +69,22 @@ $\kappa\le 2^{\aleph_0}$, as is seen by choosing $\kappa$ points
 in each interval with rational endpoints. We denote by $\BA_\kappa$
 the assertion that there is, up to order isomorphism, exactly one
 $\kappa$-dense set of reals.
+
+For uncountable $\kappa$, let $\nm_{\omega_1}(\kappa)$ be the least
+cardinality of a family $\F$ of functions from $\kappa$ to $\kappa$
+such that for every $g:\kappa\to\kappa$ there is an $f\in\F$ with
+\[
+             |\{\alpha<\kappa:f(\alpha)=g(\alpha)\}|\ge\aleph_1.
+\]
+The matching inequality $\nm_{\omega_1}(\kappa)>\kappa$ means that for
+any family of at most $\kappa$ such functions there is a single
+$g:\kappa\to\kappa$ agreeing only countably often with each of them.
+
+In 1973 Baumgartner \cite{Bau73} proved the consistency of
+$\BA_{\aleph_1}$. He asked \cite{Bau82} whether $\BA_{\aleph_2}$
+is consistent. For our answer it suffices that some $\kappa$ be
+$2^\kappa$-supercompact. As usual, $P_\kappa(\mu)$ is the set of
+subsets of $\mu$ of cardinality less than $\kappa$.
 
 \begin{mainthm}
 Suppose $\kappa$ is uncountable and there is a $\kappa$-complete
@@ -89,29 +101,15 @@ In particular,
 \]
 \end{mainthm}
 
-The history of the problem at $\aleph_2$ merits some comment.
-Moore and Todor\v{c}evi\'c \cite[\S5]{MT} report that in 2014
-Neeman announced, relative to a large cardinal, the consistency
-of their principle $(*)$ with CH by a countably closed forcing,
-and that he subsequently obtained the consistency of $(**)$.
-Larson \cite{Lar} records a positive answer by Neeman to
-Baumgartner's question in March 2016. See also the introduction
-to Gilton and Neeman \cite{GN}. More recently Krueger \cite{Kru}
-described the consistency of $(**)$ as unresolved and proved that
-$(**)$ is equivalent to the conjunction of two statements, each
-separately consistent with CH. The argument given here is independent
-of the announced proofs.
+Let $X$ and $Y$ be $\kappa$-dense. In the forcing of finite
+increasing partial maps from $X$ to $Y$ ordered by extension,
+the maps $\{(x,y)\}$, $y\in Y$, form an antichain for each fixed
+$x$. To get the countable chain condition (ccc) we must limit each
+$x$ to countably many possible images, and likewise for preimages.
+How can we choose them to rule out uncountable antichains of
+maps with two or more pairs?
 
-Consider the most obvious attempt at forcing an isomorphism of
-$X$ with $Y$, namely to order the finite increasing partial maps
-by extension. For a fixed $x\in X$ the maps $\{(x,y)\}$, $y\in Y$,
-already form an antichain. Thus if we are to use a ccc forcing
-we must decide in advance on a countable set of possible images
-of each $x$. The same applies to preimages. The question is how
-to choose these countable sets so as to take care of antichains
-of maps with more than one pair.
-
-The following property of functions suffices. Write
+We shall use the following form of the matching inequality. Write
 $\pred(\kappa)$ for the assertion that for every family
 $\seq{f_\xi:\xi<\kappa}$ of partial functions from $\kappa$ to
 $\kappa$ there is an injection $g:\kappa\longrightarrow\kappa$ with
@@ -119,12 +117,7 @@ $\kappa$ there is an injection $g:\kappa\longrightarrow\kappa$ with
  |\{x\in\dom f_\xi:g(x)=f_\xi(x)\}|\le\aleph_0
                          \qquad(\xi<\kappa).
 \end{equation}
-The restriction of this assertion at $\aleph_2$ to families of
-total injections is $(*)$. To put \eqref{eq:avoid} in terms of
-a cardinal invariant, let $\nm_{\omega_1}(\kappa)$, for uncountable
-$\kappa$, be the least size of a family $\mathcal F\subseteq{}^\kappa
-\kappa$ such that every $g:\kappa\to\kappa$ agrees with some
-$f\in\mathcal F$ on an uncountable set. Then
+For uncountable $\kappa$ a pairing argument gives
 \[
               \pred(\kappa)\quad\Longleftrightarrow\quad
                        \nm_{\omega_1}(\kappa)>\kappa .
@@ -136,6 +129,29 @@ put $F_\xi(x)=v$ if $f_\xi(x)=e(x,v)$, and $F_\xi(x)=0$ otherwise.
 Choose $G$ agreeing only countably often with each $F_\xi$. Then
 $g(x)=e(x,G(x))$ is injective and every agreement with $f_\xi$
 is an agreement of $G$ with $F_\xi$.
+
+Take $\kappa=\aleph_2$ for the moment. If we restrict
+\eqref{eq:avoid} to families of injections $f_\xi:\kappa\to\kappa$,
+we obtain the principle $(*)$ of Moore and Todor\v{c}evi\'c
+\cite{MT}. Their principle $(**)$ asks in addition that for each
+$\xi$ there be a countable set $D_\xi\subseteq\kappa$ such that
+\[
+ f_\xi(g(\alpha))\ne g(\beta)\qquad
+       (\alpha,\beta\notin D_\xi,\ \alpha\ne\beta).
+\]
+Adding the exceptional set in \eqref{eq:avoid} to $D_\xi$ gives
+the formulation in \cite[Definition~2.1]{Kru}.
+
+Moore and Todor\v{c}evi\'c \cite[\S5]{MT} report that in 2014
+Neeman announced, relative to a large cardinal, the consistency
+of $(*)$ with the continuum hypothesis (CH) by a countably closed forcing, and that he
+subsequently obtained the consistency of $(**)$. Larson \cite{Lar}
+records a positive answer by Neeman to Baumgartner's question in
+March 2016. See also the introduction to Gilton and Neeman \cite{GN}.
+More recently Krueger \cite{Kru} described the consistency of $(**)$
+as unresolved and proved that $(**)$ is equivalent to the conjunction
+of two statements, each separately consistent with CH. The argument
+given here is independent of the announced proofs.
 
 We divide the proof of the main theorem into two parts.
 
@@ -152,14 +168,11 @@ $\pred(\kappa)$ holds. There is a forcing of size at most $2^\kappa$
 preserving $\omega_1$ and $\kappa$ and forcing $\BA_\kappa$.
 \end{theorem}
 
-We prove these theorems in reverse order. In the proof of
-Theorem~\ref{th:iso} the point is that if a certain uncountable
-family of finite maps were an antichain, then, after thinning the
-family, the choice made for each pair could be recovered from
-the other choices and the points for which they were made.
-We use $\pred(\kappa)$ to arrange that this is impossible.
-One of the lemmas used to do this also gives $(**)$
-(Corollary~\ref{cor:star}).
+We prove Theorem~\ref{th:iso} first. An uncountable antichain
+of finite maps would, after thinning, allow us to recover each
+choice of an image from the other choices and the points for
+which they were made. We use $\pred(\kappa)$ to prevent this.
+One of the lemmas also gives $(**)$ (Corollary~\ref{cor:star}).
 
 Most of the paper is devoted to Theorem~\ref{th:prep}. It is
 easy to add a function which agrees only countably often with
@@ -171,24 +184,18 @@ to isolate the chain condition argument of Sections~\ref{sec:answers}
 and~\ref{sec:compare}. The main use of the measure is explained in
 Section~\ref{sec:lift}.
 
-We identify cardinals with their initial ordinals and include finite
-sets among the countable sets. We record a minor point about the
-definition of density.
-One often calls a nonempty suborder $X$ of $\R$
-$\kappa$-dense when it has no endpoints and
-$|(x,y)_X|=\kappa$ for $x<y$ in $X$. Such an $X$ has size $\kappa$,
-since its internal intervals form an open cover in the subspace
-topology and admit a countable subcover. Choose a countable subset
-$D$ dense in that topology. It meets every internal interval and is
-cofinal and coinitial. Fix an order isomorphism $e:D\to\Q$ by
-Cantor's theorem. Then
-\[
-                  x\longmapsto \sup\{e(d):d\in D,\ d<x\}
-\]
-is strictly increasing, by inserting two points of $D$ between any
-two given points. It sends each $d$ to $e(d)$, so every real interval
-contains two image points and hence $\kappa$ of them. Thus the two conventions give equivalent assertions
-of uniqueness up to isomorphism.
+We identify cardinals with their initial ordinals. Countable sets
+may be finite. One also calls a nonempty $X\subseteq\R$
+$\kappa$-dense if it has no endpoints and $|(x,y)_X|=\kappa$
+whenever $x<y$ belong to $X$. This gives the same axiom. Indeed,
+countably many internal intervals cover $X$ by second countability,
+so $|X|=\kappa$. Choose a countable dense subset $D$ of $X$ in the
+subspace topology. It meets every internal interval and is cofinal
+and coinitial. By Cantor's theorem fix an isomorphism $e:D\to\Q$.
+Extend $e$ to $X$ by sending $x$ to $\sup\{e(d):d\in D,\ d<x\}$.
+Two points of $D$ between any $x<y$ witness strict increase. The
+image contains $\Q$, so every real interval contains two image
+points and hence $\kappa$ of them.
 
 \section{A consequence of the matching inequality}\label{sec:select}
 
@@ -356,28 +363,20 @@ At $\kappa=\aleph_2$ the inequality $\nm_{\omega_1}(\kappa)>\kappa$
 implies $(**)$ of Moore and Todor\v{c}evi\'c.
 \end{corollary}
 \begin{proof}
-Let $\mathcal H$ be a family of at most $\kappa$ injections
-$f:\kappa\to\kappa$. The principle $(*)$ asks for an injection
-$g:\kappa\to\kappa$ agreeing only countably often with each $f$.
-For $(**)$ we require, for each $f\in\mathcal H$, a countable
-$D_f\subseteq\kappa$ such that
-\[
- \begin{aligned}
- f(\alpha)&\ne g(\alpha) &&(\alpha\notin D_f),\\
- f(g(\alpha))&\ne g(\beta)
-                 &&(\alpha\ne\beta,\ \alpha,\beta\notin D_f).
- \end{aligned}
-\]
-This is the formulation in \cite[Definition~2.1]{Kru}.
-Apply Lemma~\ref{lem:sparse} to the lists $L_f(x)=\{f(x)\}$
-and the graphs joining $v$ to $f(v)$ whenever these points differ.
-Each vertex has at most one image and one preimage, so the graphs
-are locally countable. For each $f$ let $D_f$ be the union of the
-two exceptional sets supplied by the lemma. The two inequalities follow immediately.
+Let $f_\xi:\kappa\to\kappa$, $\xi<\kappa$, be injections. Apply
+Lemma~\ref{lem:sparse} to the lists $L_\xi(x)=\{f_\xi(x)\}$ and
+the graphs joining $v$ to $f_\xi(v)$ whenever these points differ.
+Each vertex has at most one image and one preimage. Let $g$ be the
+injection given by the lemma and let $D_\xi$ be the union of the
+two exceptional sets for $\xi$. If $\alpha\notin D_\xi$, then
+$g(\alpha)\ne f_\xi(\alpha)$ by the list condition. If also
+$\beta\ne\alpha$, then $g(\alpha)$ and $g(\beta)$ are distinct
+and are not joined in the $\xi$th graph. Hence
+$f_\xi(g(\alpha))\ne g(\beta)$.
 \end{proof}
 
-Thus the preparation of Theorem~\ref{th:prep} gives $(**)$ together
-with CH. In the presence of $2^{\aleph_2}=\aleph_3$ we could now appeal to
+Theorem~\ref{th:prep} and Corollary~\ref{cor:star} together give
+CH and $(**)$. In the presence of $2^{\aleph_2}=\aleph_3$ we could now appeal to
 \cite[Theorem~1.5]{MT}. We give the argument for
 Theorem~\ref{th:iso} since we will want the bound on the size
 of the forcing.
@@ -430,19 +429,21 @@ $\bigcup_{\xi\in A}D^{1-d_j}_\xi$.
 \end{itemize}
 If there is a unique real value of $t'_k$ completing this tuple
 to a point of $C$, put its label $\xi$ in $O_C(A)$ whenever the
-value belongs to $D^{1-d_k}_\xi$. We ask for uniqueness among \emph{all} reals, so that increasing
-$A$ cannot destroy uniqueness. Thus $O_C$ is monotone. There are countably
-many choices of the fixed data, and at most one label per choice.
+value belongs to $D^{1-d_k}_\xi$. The operation $O_C$ is monotone
+because uniqueness is tested among \emph{all} reals, independently
+of $A$. There are countably many choices of the fixed data and at
+most one label per choice.
 There are at most $2^{\aleph_0}\le\kappa$ such closed sets and only
 countably many finite direction sequences. Choose $g$ by
 Proposition~\ref{prop:free} for all these operations at once.
 
 Let $Q$ consist of the finite increasing partial bijections
 from $X_0$ to $X_1$ made up of the allowed pairs, each with its
-chosen tag. The ordering is reverse inclusion, tags included. Given an unused point on either side, take it
-as source. The required target lies in an open interval or ray
-determined by the neighboring pairs, or in the whole line.
-The assigned set supplies such a target. Thus $Q$ has size at most $\kappa$ and the union of the generic
+chosen tag. Order $Q$ by reverse inclusion, tags included. Clearly
+$|Q|\le\kappa$. To add an unused point on either side, take it as
+source. The neighboring pairs leave an open interval, a ray or the
+whole line in which to choose its target. The assigned set meets
+this interval. It follows by density that the union of the generic
 filter is an isomorphism.
 
 We claim that $Q$ is ccc. Let $\{p_\xi:\xi<\omega_1\}\subseteq Q$.
@@ -452,12 +453,12 @@ We may further suppose that on each side the successive coordinates
 belong to fixed, pairwise disjoint intervals with rational endpoints,
 in increasing order. At each position
 we may arrange either a constant pair or that both endpoints are
-individually one-to-one across the family. Indeed a repeated source
-has only countably many targets. A repeated target determines the
-label by disjointness and then the source by injectivity of $g$.
-Thus an uncountable repetition of either endpoint allows us to fix
-the pair. In the remaining case each endpoint occurs countably often,
-and recursion of length $\omega_1$ gives the required thinning.
+individually one-to-one across the family. If a source occurs
+uncountably often, fix one of its countably many targets on an
+uncountable subfamily. A target determines its label by disjointness
+and then its source by injectivity of $g$. If neither endpoint
+occurs uncountably often, choose the rows recursively for $\omega_1$
+steps, avoiding previously used endpoints.
 Discard the constant positions. The interval separation guarantees
 that they can be restored.
 
@@ -484,8 +485,8 @@ by the other $2n-1$ coordinates, then every $x\in S$ would satisfy
 \[
                   g(x)\in O_C(S\cup g[S\setminus\{x\}]),
 \]
-contrary to \eqref{eq:free}. Thus some target can be varied
-while all other coordinates are held fixed.
+contrary to \eqref{eq:free}. We can therefore vary one target
+in each such row while holding the other coordinates fixed.
 
 Fix $k<n$ and $a\in\Q$ so that for uncountably many rows there
 are two choices for the $k$th target in $C$, one on either side
@@ -526,9 +527,10 @@ ground model to these sets for all $\kappa$ names at once.
 At a proper stage the iteration has a dense presentation of size
 at most $\kappa$. Use ordinal indices below $\kappa$ for the conditions
 at each coordinate and decide the finitely many indices by strengthening,
-starting with the last coordinate and repeating below it. Thus there
-are at most $\kappa^{\aleph_0}=\kappa$ nice names for reals at that
-stage. The finite support iteration theorem and Theorem~\ref{th:onepair}
+starting with the last coordinate and repeating below it. A nice name
+for a real uses only countably many conditions from this dense set,
+giving at most $\kappa^{\aleph_0}=\kappa$ such names.
+The finite support iteration theorem and Theorem~\ref{th:onepair}
 now apply inductively.
 
 At each proper stage the number of pairs of names for $\kappa$-sequences
@@ -575,7 +577,7 @@ Let $K_i$, $i\le\lambda$, be the initial segments of $K_\lambda$,
 each a regular suborder, and let $M_i=V[G_i]$ be the corresponding
 generic extensions. The collapse is included in $K_0$. Each $K_i$ is countably closed, has the
 $\lambda$-cc, preserves $\kappa$ as a regular cardinal and makes
-$\kappa=\rho^+$. Thus in each $M_i$
+$\kappa=\rho^+$. In each $M_i$ we have
 \begin{equation}\label{eq:arith}
             2^{\aleph_0}=\rho,\qquad
             \rho^{\aleph_0}=\rho,\qquad \kappa^{\aleph_0}=\kappa .
@@ -756,8 +758,8 @@ upper columns below $j(i)$, is a record in $M_i$. It consists of
 an old auxiliary condition and a countable list of objects from
 $M_i$, and the preparation adds no countable sequences. The image
 order on that prefix is fixed, since $J_\gamma$ extends $J_i$
-on $P_i$ and its order relation. Thus stronger prefixes can be
-substituted in these records. At countable limits take the prescribed
+on $P_i$ and its order relation. This allows us to substitute a
+stronger prefix in a record. At countable limits take the prescribed
 auxiliary bound and the unions of stems and lists. The target contains
 the resulting countable data by closure. These operations commute
 with restriction. In particular a witness to compatibility restricts
@@ -859,54 +861,54 @@ closed the collection under the indicated operations and only then
 chose names. The operations themselves made no reference to the
 choice of names.
 
-We now choose by induction on $i\in I$ a club $C_i$ in $\kappa$
-belonging to $M_i$. If $d\in C_i$ and $\cf(d)=\rho$, we require
-closure below $d$ under the following four operations. That is,
-if the ordinals specifying the arguments are less than $d$, the
-same is true of all the ordinals obtained. A countable sequence
-of arguments is specified by its members.
+By induction on $i\in I$ we choose a club $C_i\subseteq\kappa$ in
+$M_i$ and a threshold $b_i<\kappa$ in $M_{i+1}$. Once we have
+$C_i$, put
+\[
+                  d_i(u)=\min\{d\in C_i:d>u,\ \cf(d)=\rho\}.
+\]
+We call $d_i(a(y))$ the height of $(i,y)$. Since $d_i$ belongs
+to $M_i$, we can apply \eqref{eq:fast} to it. Choose $b_i\ge e(i)$
+above the addresses of the fewer than $\kappa$ exceptions, so that
+\begin{equation}\label{eq:height}
+        y\in T_i,\quad a(y)\ge b_i\quad\Longrightarrow\quad
+                            y>d_i(a(y)).
+\end{equation}
+
+It remains to specify $C_i$. Suppose the choices have been made
+for $l\in I$ below $i$. At each $d\in C_i$ of cofinality $\rho$
+we require closure below $d$ under the following four operations.
+If all ordinals specifying the arguments are below $d$, the same
+must hold for the results. A countable sequence of arguments is
+specified by its members.
 \begin{enumerate}\renewcommand{\labelenumi}{(\Alph{enumi})}
 \item Given the codes of $v$ and the list at $j(i)$, the pairs
 $(e(l),y)$ specifying $X$, and the inputs in $Z$, return the codes
 of all upper answers $w$ in Lemma~\ref{lem:reply} and all decided
 values below $\kappa$.
 \item From an upper record at length $i$ return, for every tracked
-$l<i$, the column code $e(l)$, the threshold $b_l$ defined below,
+$l<i$, the column code $e(l)$, the threshold $b_l$,
 and the codes of its restriction to $l$ and its list at $j(l)$.
 \item Return the code of a prefix replacement from the old record,
 the earlier column code, the replacement record and a countable list
 of outputs inserted at that column. Return also codes for countable
 limits of records and unions of increasing lists.
 \item From $e(l)$ with $l<i$ and an address $u$, return
-$d_l(u)$ defined below and every $y\in T_l$ with $a(y)=u$.
+$d_l(u)$ and every $y\in T_l$ with $a(y)=u$.
 \end{enumerate}
-We restrict these operations to the cases in which the indicated
-codes exist. In (D) all the
-indicated outputs are already known in $M_i$ and there are at most
-$\rho$ of them, by \eqref{eq:slow}. The same bound holds in (A)--(C).
+We use these operations only when the indicated codes exist.
+Although the collection was chosen in $N$, the set $I$, the map
+$e$ and the indexed family of names belong to $V$. In (A) we use a
+$U_i$-name at $j(i)$, and (B) and (D) refer only to earlier columns.
+All four operations can therefore be computed in $M_i$. In (D)
+there are at most $\rho$ outputs by \eqref{eq:slow}. The same
+bound holds in (A)--(C).
 For each $\beta<\kappa$, inputs with components below $\beta$
 number at most $\rho$ by \eqref{eq:arith}. Take closure points of
 the function strictly bounding all returns on those inputs.
 At cofinality $\rho$ every countable input below a closure point
 is bounded there. The recursion is available at later prefixes by
 the fixed choices of names and earlier generics.
-
-In $M_i$ set
-\[
-                  d_i(u)=\min\{d\in C_i:d>u,\ \cf(d)=\rho\}.
-\]
-In $M_{i+1}$ take $b_i\ge e(i)$ so large that
-\begin{equation}\label{eq:height}
-        y\in T_i,\quad a(y)\ge b_i\quad\Longrightarrow\quad
-                            y>d_i(a(y)).
-\end{equation}
-To see that we may do this, recall that although the collection
-was chosen in $N$, the set $I$, the map $e$ and the indexed family
-of names all belong to $V$. Further, (A) uses a $U_i$-name at
-$j(i)$, and (D) refers only to $l<i$. Thus $d_i$ belongs to $M_i$,
-and we can apply \eqref{eq:fast} to it. It suffices to take $b_i$
-above the addresses of the fewer than $\kappa$ exceptions.
-We call $d_i(a(y))$ the height of $(i,y)$.
 
 \medskip
 Take records $p\in P_\gamma$ and $r\in R_\gamma$ in the collection.
@@ -988,8 +990,9 @@ decided for $\dot f(x(y))$ is an ordinal below $\kappa$, then by
                       \dot f(x(y))<d<y .
 \]
 In all other cases the inequality $\dot f(x(y))\ne y$ is automatic.
-Thus we have extended both conditions. Set $c'=i$ and $B'=d$. Requirement (i) holds
-by the choice of $q,w$. All newly introduced lower entries and all
+This verifies \eqref{eq:extension} for the new entries.
+Set $c'=i$ and $B'=d$. Requirement (i) holds by the choice of
+$q,w$. All newly introduced lower entries and all
 newly tracked columns are below $i$, so the remaining pending
 entries have height above $d$.
 
@@ -1006,8 +1009,9 @@ This restores all three requirements.
 prescribed bounds, so that
 the two stems and the tracked columns are unions. Reset the cutoff
 to $0$ and put $B=\sigma$, the supremum of the processed heights.
-The inclusion of stems persists, and $P_0$ is trivial. Each tracked
-$l$ has been tracked on a tail. Thus $b_l<\sigma$. For any
+The inclusion of stems persists, and $P_0$ is trivial. For each
+tracked $l$ we have $b_l<\sigma$, since $l$ has been tracked
+on a tail. For any
 $d'\in C_l$ of cofinality $\rho$ above $\sigma$, all the relevant
 codes on that tail are below $d'$. Computation (C) and invariance
 of the limit under deletion of a bounded initial segment give (ii).
@@ -1032,9 +1036,9 @@ to it all the entries first added to the lower stem at this step.
 There are only countably many of these, and at limits no new
 entries appear. Starting with the original lower stem and closing
 under this association gives a countable set. By induction it
-contains every distinguished entry. Thus the construction cannot
-continue for $\omega_1$ steps. When it stops we are in the case
-already considered, in which nothing is pending.
+contains every distinguished entry. A construction of length
+$\omega_1$ would distinguish uncountably many different entries
+in this set. We must stop at a countable stage with nothing pending.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{th:thin}]
@@ -1048,8 +1052,8 @@ by (ii) of Lemma~\ref{lem:compat} for $r$. In $N$ form
 \[
        A=s\cup\{(i,y):i\in S(r),\ y\in T_i,\ a(y)\le B\}.
 \]
-By \eqref{eq:slow}, $|A|\le\rho<\kappa$. Thus $J_\alpha(A)=J_\alpha''A$,
-and the same holds for $s$. For some $\eta<\kappa$,
+Since $|A|\le\rho<\kappa$ by \eqref{eq:slow}, we have
+$J_\alpha(A)=J_\alpha''A$, and similarly for $s$. For some $\eta<\kappa$,
 $s_{p_\eta}\cap A=s$. Otherwise elementarity excludes the pattern
 $J_\alpha(s)$ on $J_\alpha(A)$ at every index of the image sequence.
 But the auxiliary condition forces exactly this pattern at $\kappa$,
@@ -1063,28 +1067,14 @@ antichain and $j(\eta)=\eta<\kappa$. This completes the induction.
 
 \section{The preparatory forcing}\label{sec:network}
 
-We give the construction of $K_\lambda$. One would like to
-iterate, with supports of size less than $\kappa$, the forcing
-$H_\kappa$ described below, and then lift the ultrapower embedding
-through the iteration. There is a difficulty with the usual
-master condition argument. The name for the bound at $j(i)$ must
-be a name over its predecessors, whereas the bound is to be taken
-over the generic filter through stage $i$, \emph{including} the
-generic at $i$.
-
-For this reason we put copies of shorter iterations at inaccessible
-cardinals below $\kappa$. In the image there will be a copy of the
-original iteration at level $\kappa$. We arrange the predecessors
-of $j(i)$ so that this copy is available through $i$. This accounts
-for the extra column in the definition of $K_i^+$ below.
-
-\medskip
+We begin the construction of $K_\lambda$ with the forcing for a
+single column.
 For an infinite initial ordinal $\delta$ fix the address map
 $a_\delta$ by enumerating pairs of ordinals below $\delta$ in order
 of their maximum, breaking ties lexicographically, and taking the
 first projection. The enumeration has order type $\delta$ since
-each proper initial segment has cardinality $<\delta$. Thus these
-choices agree in transitive models with the same $\delta$. Use
+each proper initial segment has cardinality $<\delta$. The definition
+is absolute between transitive models with the same $\delta$. Use
 $a=a_\kappa$ and $h(u)=\min(a(u),u)$ in Section~\ref{sec:columns}.
 
 In a model where $\delta$ is regular uncountable let $H_\delta$
@@ -1113,7 +1103,18 @@ old stem at smaller addresses. Increasing the function bound above
 a given function everywhere leaves only the old stem as possible
 exceptions to \eqref{eq:fast}.
 
-We now describe how the copies of these orders fit together.
+One would like to iterate $H_\kappa$ with supports of size less
+than $\kappa$ and then lift the ultrapower embedding through the
+iteration. The difficulty is that the name for the bound at $j(i)$
+must be a name over its predecessors, whereas the bound is taken
+over the generic filter through stage $i$, \emph{including} the
+generic at $i$.
+
+For this reason we put copies of shorter iterations at inaccessible
+cardinals below $\kappa$. In the image there will be a copy of the
+original iteration at level $\kappa$. We arrange the predecessors
+of $j(i)$ so that this copy is available through $i$.
+
 For every inaccessible $\theta$ with $\rho<\theta\le\kappa$ define
 $K^\theta_\gamma$ for $\gamma\le\theta^+$. Its background
 $C^\theta_\gamma$ consists of the following coordinates.
@@ -1246,8 +1247,8 @@ $u(i)$ be a name for $t'(i)$ if $c'\res C_{i+1}$ belongs to the
 predecessor generic, and for $t(i)$ otherwise. Under $c'$ the prefix of $u$ is equivalent to that
 of $t'$ by induction. With trivial background the earlier pure
 prefix forces extension of $t(i)$ in either case, using the given
-comparison in the first case. Thus $u\le t$ in $L_\gamma$ and
-$u\cup c'\le t'\cup c'$. The same construction works with
+comparison in the first case. This proves both $u\le t$ in $L_\gamma$
+and $u\cup c'\le t'\cup c'$. The same construction works with
 $C_{\gamma+1}$ and $K_\gamma^+$.
 
 Forcing with $L_\gamma$ first leaves $\theta$ inaccessible and adds
@@ -1330,8 +1331,8 @@ Section~\ref{sec:network} ensure that $K_\lambda$ and its full
 description have hereditary size at most $\mu$. Indeed the nodes,
 the name codes at all nodes, and the predecessor conditions used
 in them together number at most $\mu$, and all their ordinal
-parameters are below or equal to $\mu$. Thus these data belong
-to $W$ by closure. The lists pairing ground nodes, conditions and
+parameters are at most $\mu$. Closure puts these data in $W$.
+The lists pairing ground nodes, conditions and
 entry names with their $j$-images also belong to $W$, being lists
 of at most $\mu$ members of $W$. We require no list of all subsets
 of $K_\lambda$.
@@ -1431,9 +1432,9 @@ and hence generic over $W$. By \eqref{eq:master} it contains
 $j''G_\alpha$. Interpreting $j$-images of names therefore lifts
 $j$ to $J_\alpha:M_\alpha\to W[G_\alpha^*]$. Restrictions give
 the earlier lifts. The upper order is externally countably closed
-since $W$ is closed under countable sequences in $V$. Thus
+since $W$ is closed under countable sequences in $V$. To see that
 $W[G_\alpha^*]$ is closed under countable sequences in the outer
-extension. Choose a countable sequence of $W$-names for the desired
+extension, choose a countable sequence of $W$-names for the desired
 elements. The sequence belongs to $V$ by closure of the upper
 forcing and then to $W$ by closure of $W$.
 
@@ -1464,8 +1465,8 @@ of Section~\ref{sec:columns}.
 \begin{proof}[Proof of Theorem~\ref{th:prep}]
 Use $K_\lambda*P_\lambda$. The first factor is countably closed
 and $\lambda$-cc and forces $\kappa=\rho^+$. The second is countably
-closed and $\kappa$-cc by Theorem~\ref{th:thin}. Thus the two-step
-order preserves $\omega_1$ and regularity of $\kappa$, and is
+closed and $\kappa$-cc by Theorem~\ref{th:thin}. The iteration
+preserves $\omega_1$ and the regularity of $\kappa$, and is
 $\lambda$-cc. It adds no reals, so CH holds by \eqref{eq:arith}.
 
 We describe a small countably closed presentation, to keep track
@@ -1500,8 +1501,8 @@ Each $K_i*P_i$ is a regular prefix of the two-step forcing. Indeed
 \]
 is a projection in the presentation just described. For $l<i$
 the set $T_l$ is named over $K_{l+1}$ and the predictions over
-$K_l$. Thus validity and comparison through $i$ are decided by
-the prefix whenever the full condition forces them. Given a
+$K_l$. Whenever the full condition forces validity or comparison
+through $i$, the prefix alone already forces it. Given a
 stronger pair on the prefix, replace the prefix of $k$ and that
 of $r$ by the two stronger entries. The old suffix stays valid,
 and prefix replacement for $P_\lambda$ gives extension.
@@ -1515,7 +1516,7 @@ In the final extension a family of $\kappa$ partial functions on
 $\kappa$ is coded by a subset of $\kappa^3$. Decide its bits by
 maximal antichains in this dense union. Each antichain has size
 at most $\kappa$, so all the stages used are bounded by some
-$i<\lambda$. The family thus belongs to $M_i[P_i]$. By the
+$i<\lambda$. The family belongs to $M_i[P_i]$. By the
 argument following Theorem~\ref{th:thin}, $g_i$ is an injection
 witnessing \eqref{eq:avoid} for the whole family.
 \end{proof}
@@ -1537,7 +1538,7 @@ forcing theorem.
 \begin{corollary}\label{cor:joint}
 Under the hypothesis of the main theorem there is a forcing
 extension satisfying $\BA_{\aleph_1}$, $\BA_{\aleph_2}$ and
-$\mathrm{MA}_{\aleph_2}$ simultaneously.
+Martin's axiom for $\aleph_2$ dense sets simultaneously.
 \end{corollary}
 \begin{proof}
 After the preparation we have CH and $(**)$ by
@@ -1623,7 +1624,7 @@ The two presentations of the forcing argument differ in some
 respects. In place of the lifted ultrapower Lean uses a family of
 conditions indexed by the measure space. In the final iteration
 the bookkeeping is forced along with the closed preparation.
-Thus \code{Schedule.solve} assumes that $\kappa$ is inaccessible
+The theorem \code{Schedule.solve} assumes that $\kappa$ is inaccessible
 in $V$ and that a closed forcing with the stated chain condition
 and preservation properties collapses the gap and forces
 $\pred(\kappa)$. Theorem~\ref{th:iso} is not formalized as a
