@@ -1,0 +1,3 @@
+Build completed successfully (3893 jobs).
+replaying Baumgartner with --fresh
+Fresh kernel replay passed.

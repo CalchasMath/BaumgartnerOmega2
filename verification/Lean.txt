@@ -1,0 +1,380 @@
+Lean (version 4.37.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+✔ [2207/2264] Built Baumgartner.Statement
+✔ [2209/2264] Built NoAronszajn.Statement
+✔ [2224/2264] Built BAOmega2.Bounds
+✔ [2226/2268] Built NoAronszajn.ModelsOfZFC.Formulas
+✔ [2228/2268] Built NoAronszajn.Forcing.ChainConditions
+✔ [2230/2282] Built NoAronszajn.ModelsOfZFC.ElementarySetTheory
+✔ [2232/2282] Built NoAronszajn.Forcing.SystemsAndTrees
+✔ [2234/2286] Built Baumgartner.Tools.FirstOrder
+✔ [2236/2286] Built NoAronszajn.LargeCardinals.Measures
+✔ [2240/2286] Built NoAronszajn.Forcing.NamesAndQuotients
+✔ [2242/2286] Built Baumgartner.Tools.InsideModels
+✔ [2244/2286] Built NoAronszajn.Forcing.TwoStepIterations
+✔ [2246/2288] Built NoAronszajn.BooleanModels.CollapseAndPreservation
+✔ [2248/2288] Built NoAronszajn.ModelsOfZFC.SmallModels
+✔ [2250/2288] Built Baumgartner.Tools.TreesInModels
+✔ [2254/2296] Built NoAronszajn.Forcing.KnasterAndFactoring
+✔ [2256/2298] Built NoAronszajn.BooleanModels.NoNewSubsets
+✔ [2260/2298] Built NoAronszajn.LargeCardinals.NormalMeasures
+✔ [2264/2306] Built BAOmega2.Counting
+✔ [2269/2306] Built BAOmega2.Agreement
+✔ [2279/2306] Built Baumgartner.Tools.NotVacuous
+✔ [2283/2316] Built BAOmega2.Limits
+✔ [2450/2524] Built BAOmega2.Diagonal
+✔ [2452/2524] Built NoAronszajn.BooleanModels.TheBooleanUniverse
+✔ [2454/2524] Built Baumgartner.Tools.Inside
+✔ [2456/2526] Built BAOmega2.Preservation
+✔ [2458/2526] Built NoAronszajn.BooleanModels.WellFoundedModel
+✔ [2460/2534] Built NoAronszajn.BooleanModels.AxiomsInTheUniverse
+✔ [2465/2540] Built Baumgartner.Tools.FiniteBoxes
+✔ [2471/2540] Built Baumgartner.Tools.PairOrder
+✔ [2473/2540] Built NoAronszajn.BooleanModels.CardinalsInTheUniverse
+✔ [2482/2546] Built BAOmega2.Lift
+✔ [2486/2546] Built Baumgartner.Tools.Square
+✔ [2490/2546] Built BAOmega2.Addresses
+✔ [2491/2554] Built Baumgartner.Tools.Covers
+✔ [2842/3016] Built Baumgartner.Tools.Bijections
+✔ [3821/3893] Built BAOmega2.Functions
+✔ [3825/3893] Built Baumgartner.SparseSelection
+✔ [3827/3893] Built BAOmega2.Models
+✔ [3829/3893] Built BAOmega2.Rows
+✔ [3831/3893] Built Baumgartner.DenseSets
+✔ [3833/3893] Built BAOmega2.Calibration
+✔ [3835/3893] Built BAOmega2.MatchingModel
+✔ [3837/3893] Built BAOmega2.Intervals
+✔ [3839/3893] Built BAOmega2.Network
+✔ [3841/3893] Built BAOmega2.Top
+✔ [3843/3893] Built BAOmega2.Supply
+✔ [3845/3893] Built BAOmega2.Ranks
+✔ [3847/3893] Built BAOmega2.Tickets
+✔ [3849/3893] Built BAOmega2.Compare
+✔ [3851/3893] Built BAOmega2.Master
+✔ [3853/3893] Built BAOmega2.Ground
+✔ [3855/3893] Built BAOmega2.Echo
+✔ [3857/3893] Built BAOmega2.Measure
+✔ [3859/3893] Built BAOmega2.Over
+✔ [3861/3893] Built BAOmega2.Relative
+✔ [3863/3893] Built BAOmega2.Free
+✔ [3865/3893] Built BAOmega2.Product
+✔ [3867/3893] Built BAOmega2.Prediction
+✔ [3869/3893] Built BAOmega2.Amalgamation
+✔ [3871/3893] Built BAOmega2.Combined
+✔ [3873/3893] Built BAOmega2.Build
+✔ [3875/3893] Built BAOmega2.Schedule
+✔ [3877/3893] Built BAOmega2.Baumgartner
+✔ [3879/3893] Built BAOmega2
+✔ [3881/3893] Built Baumgartner.Pairing
+✔ [3883/3893] Built Baumgartner.Textbook
+✔ [3885/3893] Built Baumgartner.OwnReading
+✔ [3887/3893] Built Baumgartner.Reflection
+✔ [3889/3893] Built Baumgartner.Main
+✔ [3891/3893] Built Baumgartner
+Build completed successfully (3893 jobs).
+BAOmega2.realizes_of_measure.{u} {κ : Cardinal.{u}} (unc : ℵ₀ < κ) (M : Measure κ (BAOmega2.Measured.Points κ))
+  (normal : IsNormalFineFor M fun z => ↑z) : BAOmega2.RealizesBA κ
+BAOmega2.ba_below.{u} {κ θ : Cardinal.{u}} (unc : ℵ₀ < κ) (M : Measure κ (BAOmega2.Measured.Points κ))
+  (normal : IsNormalFineFor M fun z => ↑z) (height : θ.IsInaccessible) (lt : κ < θ) :
+  ∃ A, A.IsTransitive ∧ A.toSet.Countable ∧ ZFC (InSet A) ∧ BAOmega2.Internal.BA (InSet A)
+BAOmega2.ba_of_supercompact.{u} {κ : Cardinal.{u}} (sc : BAOmega2.Supercompact κ) :
+  ∃ A, A.IsTransitive ∧ A.toSet.Countable ∧ ZFC (InSet A) ∧ BAOmega2.Internal.BA (InSet A)
+'Review.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.measureForcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.realLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Baumgartner passed the axiom check for 457 declarations in 19 modules
+BAOmega2 passed the axiom check for 3538 declarations in 35 modules
+NoAronszajn passed the axiom check for 1174 declarations in 17 modules
+'BAOmega2.Bounds.initialCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Bounds.boundedBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Bounds.few_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.noInfiniteRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.HeightData.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.HeightData.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.DenseOrder.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.Gap.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.ReadsBits.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.ReadsBits.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.Match.iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.Solves.transitive_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.height_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Calibration.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Calibration.omegaTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Agreement.OnInitial.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Agreement.avoid_of_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.Records.prevent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.diagonalizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.nm_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.inj_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.count_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.nm_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Internal.nm_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.Series.restrict_prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.Series.linked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Diagonal.Series.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Preservation.Relative.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Preservation.Local.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.hit_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.strong_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.sharp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.answer_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Answer.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Change.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Change.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Frame.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Descending.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Limit.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Limit.tracks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Limit.shows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Lift.Change.later_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Rule.prior_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.book' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Book.stock_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Book.combine_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Growth.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Book.rule_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Book.height_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Book.ClosedAt.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ranks.Book.ClosedAt.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.Focus.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.Focus.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.Act.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.limit_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.Run.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.compares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.imposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Plan.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.test_of_reflects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Preparation.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Compare.Preparation.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Force.put_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Force.limit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Force.le_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Force.limit_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Force.limit_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Encoding.prefix_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Encoding.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Encoding.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Joins.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Reading.Mix.under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Reading.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Reading.pure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Reading.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Network.Levels.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Reading.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Row.Reading.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Prepare.address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Prepare.codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Prepare.Codes.evaluates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Prepare.Codes.Evaluates.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Prepare.Codes.Evaluates.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.MasterRow.Lists.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.MasterRow.Lists.Builds.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.MasterRow.check_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.MasterRow.master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Reflect.Frame.on_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Reflect.Frame.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Reflect.Frame.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Reflect.Frame.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.Key.wf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.collapses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Ground.codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Echo.Strip.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Echo.Strip.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Echo.Strip.write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Echo.Strip.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Echo.Strip.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.fixed_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.Scheme.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.Scheme.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.Scheme.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.Scheme.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.Scheme.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.matching_model_of_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.matching_model_of_supercompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.force_of_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Measured.Matching.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.matching_forcing_of_supercompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Over.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Over.lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Over.ranking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Over.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Sparsify.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Sparsify.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Sparsify.few_here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Sparsify.collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Sparsify.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Sparsify.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.FreeName.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.FreeName.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Base.CC.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Base.CC.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.pools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Prediction.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Prediction.noRigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Prediction.vary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Prediction.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Prediction.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Prediction.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Round.amalgamate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Round.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Round.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Base.Big.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Relative.Base.CC.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.Cond.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.Cond.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.at_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.action_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.coded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.Product.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.Product.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.Product.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.Product.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.Outer.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.family_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.early_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.ask_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.respond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.isomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Schedule.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.CanForce.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.RealizesBA.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.realizes_of_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.realizes_of_supercompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.ba_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.ChangeUniverse.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.ba_of_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.ba_of_supercompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Combined.Read.local_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Agreement.Avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.AmbientDense.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.DenseOrder.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.DenseOrder.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.intervalBA_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Calibration.realIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Calibration.functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAOmega2.Calibration.matching_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baumgartner.fromPowerSupercompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baumgartner.fromSupercompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Textbook.exists_rationals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Textbook.of_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnReading.supercompact_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnReading.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnReading.inaccessibles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnReading.model_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.prediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.starstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairing.a_iff_nm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairing.avoids_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairing.starstar_of_nm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exists_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairing.starstar_of_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnReading.isZFC_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.StarStar.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.commonException_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.commonException' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NoAronszajn.BooleanModels.CollapseAndPreservation
+replaying NoAronszajn.BooleanModels.TheBooleanUniverse
+replaying NoAronszajn.BooleanModels.AxiomsInTheUniverse
+replaying NoAronszajn.BooleanModels.NoNewSubsets
+replaying NoAronszajn.BooleanModels.CardinalsInTheUniverse
+replaying NoAronszajn.BooleanModels.WellFoundedModel
+replaying NoAronszajn.LargeCardinals.Measures
+replaying NoAronszajn.LargeCardinals.NormalMeasures
+replaying NoAronszajn.ModelsOfZFC.SmallModels
+replaying NoAronszajn.ModelsOfZFC.Formulas
+replaying NoAronszajn.ModelsOfZFC.ElementarySetTheory
+replaying NoAronszajn.Forcing.SystemsAndTrees
+replaying NoAronszajn.Forcing.TwoStepIterations
+replaying NoAronszajn.Forcing.ChainConditions
+replaying NoAronszajn.Forcing.NamesAndQuotients
+replaying NoAronszajn.Forcing.KnasterAndFactoring
+replaying NoAronszajn.Statement
+replaying BAOmega2
+replaying BAOmega2.Counting
+replaying BAOmega2.Bounds
+replaying BAOmega2.Ground
+replaying BAOmega2.Combined
+replaying BAOmega2.Baumgartner
+replaying BAOmega2.Lift
+replaying BAOmega2.Relative
+replaying BAOmega2.Top
+replaying BAOmega2.Amalgamation
+replaying BAOmega2.Rows
+replaying BAOmega2.Network
+replaying BAOmega2.MatchingModel
+replaying BAOmega2.Over
+replaying BAOmega2.Addresses
+replaying BAOmega2.Intervals
+replaying BAOmega2.Preservation
+replaying BAOmega2.Functions
+replaying BAOmega2.Limits
+replaying BAOmega2.Calibration
+replaying BAOmega2.Master
+replaying BAOmega2.Tickets
+replaying BAOmega2.Product
+replaying BAOmega2.Build
+replaying BAOmega2.Schedule
+replaying BAOmega2.Measure
+replaying BAOmega2.Models
+replaying BAOmega2.Diagonal
+replaying BAOmega2.Free
+replaying BAOmega2.Supply
+replaying BAOmega2.Agreement
+replaying BAOmega2.Compare
+replaying BAOmega2.Echo
+replaying BAOmega2.Prediction
+replaying BAOmega2.Ranks
+replaying Baumgartner
+replaying Baumgartner.OwnReading
+replaying Baumgartner.Textbook
+replaying Baumgartner.Pairing
+replaying Baumgartner.Reflection
+replaying Baumgartner.SparseSelection
+replaying Baumgartner.Statement
+replaying Baumgartner.Tools.FirstOrder
+replaying Baumgartner.Tools.Bijections
+replaying Baumgartner.Tools.TreesInModels
+replaying Baumgartner.Tools.Square
+replaying Baumgartner.Tools.Covers
+replaying Baumgartner.Tools.InsideModels
+replaying Baumgartner.Tools.NotVacuous
+replaying Baumgartner.Tools.PairOrder
+replaying Baumgartner.Tools.FiniteBoxes
+replaying Baumgartner.Tools.Inside
+replaying Baumgartner.DenseSets
+replaying Baumgartner.Main
+Build, statement checks, axiom audit and kernel replay passed.
